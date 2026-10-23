@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laurin Obermaier</title>
+<meta name="description" content="Laurin Obermaier, Entwicklungsingenieur für Software, Hardware und Prototyping aus Kusterdingen bei Tübingen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-u="laurin.obermaier" data-d="gmail.com">
+<a class="skip" href="#main">Zum Inhalt</a>
+<div class="page">
+<div class="bar"><a class="id" href="index.html">Laurin Obermaier</a><nav><a href="index.html" aria-current="page">Start</a><a href="projekte.html">Projekte</a></nav></div>
+<div class="layout">
+<aside class="aside">
+<img src="avatar.jpg" alt="Laurin Obermaier" width="132" height="132">
+<h1>Laurin <span>Obermaier</span></h1>
+<p class="role">Entwicklungsingenieur<br>Software · Hardware · Prototyping</p>
+<ul class="facts">
+<li><span>Ort</span><span>Kusterdingen bei Tübingen</span></li>
+<li><span>Status</span><span class="status">ab sofort verfügbar</span></li>
+<li><span>Seit</span><span>über 10 Jahre</span></li>
+</ul>
+<div class="actions"><a class="btn primary mail" href="#">E-Mail schreiben</a><a class="btn vcard" href="#">Kontakt speichern</a></div>
+</aside>
+<main id="main">
+<section class="block"><div class="mono">01 Profil</div><h2>Entwicklung von der Idee bis zur Serie</h2>
+<p class="lead">Über zehn Jahre Entwicklung, davon über sechs beruflich. Sicherheitskritische Embedded-Software in C und C++, Anwendungssoftware in Python und React, Konstruktion in Fusion 360 und 3D-Druck seit über zehn Jahren. Zuletzt Serien- und Vorausentwicklung kompletter E-Bike-Systeme bei einem Entwicklungspartner der Zweirad- und Automobilindustrie, daneben eigene Kundenprojekte im Nebengewerbe.</p></section>
+<section class="block"><div class="mono">02 Projekte</div><h2>19 Projekte, von der Flashsoftware bis zum Scharnier</h2>
+<p class="lead">Acht berufliche Projekte aus Serienentwicklung, Prüfstandsbau und Kundenaufträgen im Nebengewerbe, elf private Projekte aus Studium und Werkstatt, von der Leiterplatte bis zum Meerwasseraquarium.</p>
+<ul class="teaser"><li><span class="no">P01</span><div><strong>Flashsoftware und Produktionsstation</strong><p>Ein eigenes Werkzeug in Python programmiert alle Komponenten eines E-Bike-Systems über CAN und UDS, vom Display bis zu Batterie und Motor.</p></div></li><li><span class="no">P02</span><div><strong>Prüfstände für E-Bike-Antriebe</strong><p>Drei Antriebsprüfstände und ein Batterieprüfstand für Dauerlauf und HIL, von der Mechanik bis zur automatischen Auswertung.</p></div></li><li><span class="no">P03</span><div><strong>Lichtsteuerung für Modellflugzeuge</strong><p>Acht Lichtkanäle für Flugshows auf FreeRTOS, bedient über WLAN mit einer React-Oberfläche auf dem Smartphone.</p></div></li><li><span class="no">P04</span><div><strong>Meerwasseraquarium</strong><p>Komplett selbst geplant und gebaut, mit eigens konstruierten mehrgelenkigen Scharnieren aus dem 3D-Drucker.</p></div></li></ul><a class="more" href="projekte.html">Alle Projekte ansehen</a></section>
+<section class="block"><div class="mono">03 Können</div><h2>Womit ich arbeite</h2><dl class="spec">
+<dt>Embedded-Software</dt><dd>C und C++ für Steuergeräte nach ISO 26262 und ISO 13849, ESP32 mit ESP-IDF, STM32, FreeRTOS, Linux</dd>
+<dt>Bussysteme und Diagnose</dt><dd>CAN, UDS, ISO-TP, Vector CANalyzer, CANape und CANoe, Flash- und Diagnosewerkzeuge</dd>
+<dt>Anwendungssoftware</dt><dd>Python mit PyQt5, React und React Native, REST, MQTT, WebSocket, Bluetooth Low Energy</dd>
+<dt>Prüfstände und Versuch</dt><dd>Konzeption, Konstruktion und Aufbau in Hardware und Software, Dauerlauf und HIL, Testautomatisierung mit Synopsys TPT</dd>
+<dt>Messdaten und Monitoring</dt><dd>Prometheus, Grafana, Jupyter, vollautomatische Auswertung</dd>
+<dt>Build und Qualität</dt><dd>Jenkins, CMake, Docker, Git, Reviews, Unit- und Integrationstests</dd>
+<dt>Konstruktion</dt><dd>Fusion 360 seit über zehn Jahren, 3D-Druck, Musterbau, Mechanik und Kinematik</dd>
+</dl><div class="spec-end"></div></section>
+<section class="block"><div class="mono">04 Ausbildung</div><h2>Hochschule Reutlingen</h2><dl class="spec">
+<dt>2022 bis 2025</dt><dd>M. Sc. Digital Business Engineering, berufsbegleitend</dd>
+<dt>2016 bis 2020</dt><dd>B. Sc. Medizinisch-Technische Informatik</dd>
+</dl><div class="spec-end"></div></section>
+</main>
+</div>
+<footer><span>Laurin Obermaier · Kusterdingen · Stand Oktober 2026</span><nav><a href="impressum.html">Impressum</a><a href="impressum.html#datenschutz">Datenschutz</a></nav></footer>
+</div>
+<script>
+const m = document.body.dataset.u + '@' + document.body.dataset.d;
+document.querySelectorAll('a.mail').forEach(a => { a.href = 'mailto:' + m; if ('text' in a.dataset) a.textContent = m; });
+const v = document.querySelector('a.vcard');
+if (v) { v.href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent('BEGIN:VCARD\r\nVERSION:3.0\r\nN:Obermaier;Laurin;;;\r\nFN:Laurin Obermaier\r\nTITLE:Entwicklungsingenieur\r\nEMAIL:' + m + '\r\nEND:VCARD\r\n'); v.download = 'Laurin_Obermaier.vcf'; }
+</script>
+</body>
+</html>
