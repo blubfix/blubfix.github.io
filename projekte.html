@@ -82,6 +82,20 @@
                             Professor abgestimmt, die App im laufenden Vorlesungsbetrieb getestet und danach überarbeitet.</p>
                     </div>
                 </article>
+                <article class="entry" data-r="privat">
+                    <div>
+                        <div class="mono meta">Privat</div>
+                        <h3>Zigbee-Gateway für Home Assistant</h3>
+                        <p>Damit meine Zigbee-Temperatursensoren ohne Zigbee2MQTT oder ZHA in Home Assistant landen, habe
+                            ich ein eigenes Gateway gebaut. Ein ESP32-C6 arbeitet als Zigbee-Koordinator und schickt die
+                            Messwerte per WLAN an den MQTT-Broker, die Sensoren erscheinen über Discovery von selbst. Die
+                            Firmware in C mit ESP-IDF lässt sich per OTA aktualisieren. Stürzt eine neue Version ab, bevor
+                            sie den Broker erreicht, startet der Bootloader wieder die alte. Den Code habe ich gegen MISRA
+                            C:2012 geprüft und mit Unity-Tests auf dem Board abgesichert, das Gehäuse gibt es zum Drucken
+                            auf Printables.</p>
+                        <a class="more" href="https://github.com/blubfix/esp32c6-zigbee-gateway">Code auf GitHub</a>
+                    </div>
+                </article>
             </section>
             <section class="group">
                 <div class="group-head">
@@ -103,7 +117,7 @@
                     <div>
                         <div class="mono meta">Beruflich</div>
                         <h3>Laserbasiertes Entertainment-System</h3>
-                        <p>Bei Heusel Innovations habe ich 2022 die Produktentwicklung eines laserbasierten
+                        <p>Bei einem Unternehmen für Elektrotechnik, Automotive und Lasertechnik habe ich 2022 die Produktentwicklung eines laserbasierten
                             Entertainment-Systems für die Heimanwendung in der Luxusklasse übernommen. Ich habe
                             Mikrocontroller-Schaltungen mit Batteriemanagement entwickelt, Gehäuse und Maschinenteile
                             konstruiert und Prototypen im eigenen 3D-Druck und über externe Zerspanung gefertigt, dazu
@@ -186,7 +200,7 @@
                     <div>
                         <div class="mono meta">Studium</div>
                         <h3>Autopipettierroboter</h3>
-                        <p>Im Praxissemester bei Biametrics habe ich von 2018 bis 2019 einen Autopipettierroboter
+                        <p>Im Praxissemester bei einem Hersteller von Laboranalytik habe ich von 2018 bis 2019 einen Autopipettierroboter
                             komplett selbst entwickelt und aufgebaut, von der Mechanik mit selbst ausgelegten
                             Linearantrieben über die Elektronik zu deren Ansteuerung bis zur Software.</p>
                     </div>
@@ -243,7 +257,7 @@
                 </article>
             </section>
         </main>
-        <footer><span>Laurin Obermaier · Kusterdingen · Stand Oktober 2026</span>
+        <footer><span>Laurin Obermaier · Kusterdingen · Stand Dezember 2026</span>
             <nav><a href="impressum.html">Impressum</a><a href="impressum.html#datenschutz">Datenschutz</a></nav>
         </footer>
     </div>
